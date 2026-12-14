@@ -1,179 +1,416 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="theme-color" content="#1e3d2b">
-    <meta name="description"
-        content="Jasmine’s computer science portfolio: projects, learning, and thoughtful technology.">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#1e3d2b" />
+    <meta
+      name="description"
+      content="Jasmine’s computer science portfolio: projects, learning, and thoughtful technology."
+    />
     <title>Home | Jasmine</title>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
     <script src="config.js" defer></script>
     <script src="projects-data.js" defer></script>
     <script src="script.js" defer></script>
     <script src="verses.js" defer></script>
-</head>
+  </head>
 
-<body data-page="home"><a class="skip-link" href="#main">Skip to content</a>
+  <body data-page="home">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-        <a class="wordmark" href="index.html" aria-label="Jasmine home" data-name>Jasmine</a>
-        <nav aria-label="Main navigation">
-            <a href="index.html" aria-current="page">Home</a>
-            <a href="projects.html">Projects</a>
-            <a href="contact.html">Contact</a>
-          </nav>
+      <a
+        class="wordmark"
+        href="index.html"
+        aria-label="Jasmine Madora-Rivas home"
+        >Jasmine Madora-Rivas</a
+      >
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
     </header>
     <main id="main">
-        <section class="hero" id="home" aria-labelledby="intro-title">
-            <div class="hero-copy">
-                <p class="eyebrow">Ingenuity, Inquisitivity &amp; Prosperity</p>
-                <h1 id="intro-title">Hi, I’m <span data-name>Jasmine</span>.</h1>
-                <p class="hero-statement">Thoughtful design.<br>Purposeful technology.</p>
-                <p class="intro-meta">Computer Science student · Seattle Pacific University</p>
-                <p class="degree">B.S. Computer Science · Data Analytics minor<br>Expected graduation June 2027</p>
-                <div class="actions"><a class="button" href="#projects">Explore my work <span
-                            aria-hidden="true">↗</span></a><button class="button button-outline" type="button"
-                        data-resume>View résumé</button></div>
-            </div>
-            <div class="hero-art"><img src="assets/botanical.jpg" alt="" width="1536" height="1024"><img id="headshot"
-                    class="headshot" alt="Portrait of Jasmine" hidden></div>
-        </section>
-        <section class="about section" id="about" aria-labelledby="about-title">
-            <div class="section-heading">
-                <p class="eyebrow">The person behind the projects</p>
-                <h2 id="about-title">A little about me</h2>
-            </div>
-            <div>
-                <p class="lead">I love a challenge and the chance to build something meaningful.</p>
-                <p>I’m studying Computer Science at Seattle Pacific University, with a minor in Data Analytics. I’m
-                    interested in software engineering and in making technology useful, approachable, and thoughtful.
-                </p>
-                <p>My experience supporting children in schools and youth programs shapes my interest in tools that meet people where they are. 
-                    My faith in Christ guides how I approach learning, work, and serving others. 
-                    Outside of technology, I find inspiration in plants, personal style, and everyday life.</p>
-            </div>
-        </section>
-        <section class="section skills-section" id="skills" aria-labelledby="skills-title">
-            <p class="eyebrow">Explore the connections</p>
-            <h2 id="skills-title">Skills, rooted in practice.</h2>
-            <p>Select a skill to see the work behind it.</p>
-            <div class="skill-list" aria-label="Skills">
-                <button type="button" class="skill-bubble" aria-controls="web-evidence" aria-expanded="false">❧ HTML & CSS</button>
-                <button type="button" class="skill-bubble lavender" aria-controls="js-evidence" aria-expanded="false">✧ JavaScript</button>
-                <button type="button" class="skill-bubble peach" aria-controls="concept-evidence" aria-expanded="false">❧ Concept development</button>
-                <button type="button" class="skill-bubble pink"aria-controls="research-evidence" aria-expanded="false">✧ Research</button>
-                <button type="button" class="skill-bubble lavender" aria-controls="cpp-evidence" aria-expanded="false">❧ C++</button>
-                <button type="button" class="skill-bubble peach" aria-controls="python-evidence" aria-expanded="false">✧ Python</button>
-                <button type="button" class="skill-bubble" aria-controls="r-evidence" aria-expanded="false">❧ R</button>
-                <button type="button" class="skill-bubble pink" aria-controls="sql-evidence" aria-expanded="false">✧ SQL</button>
-                <button type="button" class="skill-bubble lavender" aria-controls="vscode-evidence" aria-expanded="false">❧ VS Code</button>
-            </div>
-            <article id="web-evidence" class="skill-evidence" hidden>
-                <p class="eyebrow">HTML & CSS in practice</p>
-                <h3>This portfolio</h3>
-                <p>I began structuring the page with semantic HTML and styling its layout, navigation, project cards,
-                    and responsive states with CSS. This completed version includes AI-assisted code, which I am
-                    reviewing and customizing.</p>
-                <button type="button" class="text-link" data-project="portfolio"> Explore the website project ↗</button>
-            </article>
-            <article id="js-evidence" class="skill-evidence" hidden>
-                <p class="eyebrow">JavaScript in practice</p>
-                <h3>From click to interaction</h3>
-                <p>I practiced selecting elements, responding to click events, toggling evidence panels, and updating
-                    accessibility attributes. This version extends that pattern to project and résumé dialogs with AI
-                    assistance.</p>
-                <button type="button" class="text-link" data-project="portfolio">See the implementation context ↗</button>
-            </article>
-            <article id="concept-evidence" class="skill-evidence" hidden>
-                <p class="eyebrow">Concept development in practice</p>
-                <h3>Mente Learning</h3>
-                <p>My contribution was the original learning concept and Chrome extension proposal: help students learn
-                    through hints and one step at a time. My teammates implemented the hackathon version.</p>
-                <div class="actions">
-                    <button type="button" class="text-link" data-project="mente">Explore Mente ↗</button>
-                    <button type="button" class="text-link" data-project="paira">Paira concept ↗</button>
-                    <button type="button" class="text-link" data-project="crescia">Crescia concept ↗</button>
-                </div>
-            </article>
-            <article id="research-evidence" class="skill-evidence" hidden>
-                <p class="eyebrow">Research in progress</p>
-                <h3>MILO: speech & audio</h3>
-                <p>I’m researching speech and audio tools for our autonomous home assistant. This is ongoing work;
-                    findings, prototypes, and implementation evidence will be added as they are completed.</p>
-                <button type="button" class="text-link" data-project="milo">Explore MILO ↗</button>
-            </article>
-        </section>
-        <section class="section" id="projects" aria-labelledby="projects-title">
-            <div class="heading-row">
-                <div>
-                    <p class="eyebrow">Ideas taking shape</p>
-                    <h2 id="projects-title">Selected projects</h2>
-                    <p>A glimpse into what I’m building and learning.</p>
-                </div>
-                <a class="text-link" href="projects.html">View all projects ↗</a>
-            </div>
-            <div class="carousel" id="project-carousel" aria-label="Selected projects" tabindex="0"></div>
-            <div class="carousel-controls">
-                <p>Scroll to explore <span aria-hidden="true">⟷</span></p>
-                <div>
-                    <button type="button" class="circle-button" data-scroll="-1" aria-label="Previous projects">←</button>
-                    <button type="button" class="circle-button" data-scroll="1" aria-label="Next projects">→</button>
-                </div>
-            </div>
-        </section>
-        <section class="section learning" id="experience" aria-labelledby="learning-title">
-            <div>
-                <p class="eyebrow">Growing with intention</p>
-                <h2 id="learning-title">Learning & experience</h2>
-            </div>
-            <div class="experience-list">
-                <article>
-                    <p class="badge">Certification goal</p>
-                    <h3>AWS Certified Developer – Associate</h3>
-                    <p data-certification>Planned certification</p>
-                    <p>I chose the certification route to build cloud development knowledge alongside my computer
-                        science studies.</p>
-                </article>
-                <article>
-                    <p class="eyebrow">People, teamwork & responsibility</p>
-                    <h3>Experience beyond the classroom</h3>
-                    <p>Warehouse operations at Amazon, elementary school tutoring with Seattle Public Schools, and youth
-                        development with Boys & Girls Club South Puget Sound.</p>
-                    <p>These experiences have helped me practice communication, adaptability, and care for the people I
-                        work with.</p>
-                </article>
-            </div>
-        </section>
+      <section class="hero" id="home" aria-labelledby="intro-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Ingenuity, Inquisitivity &amp; Prosperity</p>
+          <h1 id="intro-title">Hi, I’m Jasmine</h1>
+          <p class="hero-statement">
+            Thoughtful design<br />Purposeful technology
+          </p>
+          <p class="intro-meta">
+            Computer Science student · Seattle Pacific University
+          </p>
+          <p class="degree">
+            B.S. Computer Science · Data Analytics minor<br />Expected
+            graduation June 2027
+          </p>
+          <div class="actions">
+            <a class="button" href="#projects"
+              >Explore my work <span aria-hidden="true">↗</span></a
+            ><button class="button button-outline" type="button" data-resume>
+              View résumé
+            </button>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img
+            src="assets/botanical.jpg"
+            alt=""
+            width="1536"
+            height="1024"
+          /><img
+            id="headshot"
+            class="headshot"
+            alt="Portrait of Jasmine"
+            hidden
+          />
+        </div>
+      </section>
+      <section class="about section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">The person behind the projects</p>
+          <h2 id="about-title">A little about me</h2>
+        </div>
+        <div>
+          <p class="lead">
+            I love a challenge and the chance to build something meaningful.
+          </p>
+          <p>
+            I’m studying Computer Science at Seattle Pacific University, with a
+            minor in Data Analytics. I’m interested in software engineering and
+            in making technology useful, approachable, and thoughtful.
+          </p>
+          <p>
+            My experience supporting children in schools and youth programs
+            shapes my interest in tools that meet people where they are. My
+            faith in Christ guides how I approach learning, work, and serving
+            others. Outside of technology, I find inspiration in plants,
+            personal style, and everyday life.
+          </p>
+        </div>
+      </section>
+      <section
+        class="section skills-section"
+        id="skills"
+        aria-labelledby="skills-title"
+      >
+        <p class="eyebrow">Explore the connections</p>
+        <h2 id="skills-title">Skills, rooted in practice.</h2>
+        <p>Select a skill to see the work behind it.</p>
+        <div class="skill-list" aria-label="Skills">
+          <button
+            type="button"
+            class="skill-bubble"
+            aria-controls="web-evidence"
+            aria-expanded="false"
+          >
+            ❧ HTML & CSS
+          </button>
+          <button
+            type="button"
+            class="skill-bubble lavender"
+            aria-controls="js-evidence"
+            aria-expanded="false"
+          >
+            ✧ JavaScript
+          </button>
+          <button
+            type="button"
+            class="skill-bubble peach"
+            aria-controls="concept-evidence"
+            aria-expanded="false"
+          >
+            ❧ Concept development
+          </button>
+          <button
+            type="button"
+            class="skill-bubble pink"
+            aria-controls="research-evidence"
+            aria-expanded="false"
+          >
+            ✧ Research
+          </button>
+          <button
+            type="button"
+            class="skill-bubble lavender"
+            aria-controls="cpp-evidence"
+            aria-expanded="false"
+          >
+            ❧ C++
+          </button>
+          <button
+            type="button"
+            class="skill-bubble peach"
+            aria-controls="python-evidence"
+            aria-expanded="false"
+          >
+            ✧ Python
+          </button>
+          <button
+            type="button"
+            class="skill-bubble"
+            aria-controls="r-evidence"
+            aria-expanded="false"
+          >
+            ❧ R
+          </button>
+          <button
+            type="button"
+            class="skill-bubble pink"
+            aria-controls="sql-evidence"
+            aria-expanded="false"
+          >
+            ✧ SQL
+          </button>
+          <button
+            type="button"
+            class="skill-bubble lavender"
+            aria-controls="vscode-evidence"
+            aria-expanded="false"
+          >
+            ❧ VS Code
+          </button>
+        </div>
+        <article id="web-evidence" class="skill-evidence" hidden>
+          <p class="eyebrow">HTML & CSS in practice</p>
+          <h3>This portfolio</h3>
+          <p>
+            I began structuring the page with semantic HTML and styling its
+            layout, navigation, project cards, and responsive states with CSS.
+            This completed version includes AI-assisted code, which I am
+            reviewing and customizing.
+          </p>
+          <button type="button" class="text-link" data-project="portfolio">
+            Explore the website project ↗
+          </button>
+        </article>
+        <article id="js-evidence" class="skill-evidence" hidden>
+          <p class="eyebrow">JavaScript in practice</p>
+          <h3>From click to interaction</h3>
+          <p>
+            I practiced selecting elements, responding to click events, toggling
+            evidence panels, and updating accessibility attributes. This version
+            extends that pattern to project and résumé dialogs with AI
+            assistance.
+          </p>
+          <button type="button" class="text-link" data-project="portfolio">
+            See the implementation context ↗
+          </button>
+        </article>
+        <article id="concept-evidence" class="skill-evidence" hidden>
+          <p class="eyebrow">Concept development in practice</p>
+          <h3>Mente Learning</h3>
+          <p>
+            My contribution was the original learning concept and Chrome
+            extension proposal: help students learn through hints and one step
+            at a time. My teammates implemented the hackathon version.
+          </p>
+          <div class="actions">
+            <button type="button" class="text-link" data-project="mente">
+              Explore Mente ↗
+            </button>
+            <button type="button" class="text-link" data-project="paira">
+              Paira concept ↗
+            </button>
+            <button type="button" class="text-link" data-project="crescia">
+              Crescia concept ↗
+            </button>
+          </div>
+        </article>
+        <article id="research-evidence" class="skill-evidence" hidden>
+          <p class="eyebrow">Research in progress</p>
+          <h3>MILO: speech & audio</h3>
+          <p>
+            I’m researching speech and audio tools for our autonomous home
+            assistant. This is ongoing work; findings, prototypes, and
+            implementation evidence will be added as they are completed.
+          </p>
+          <button type="button" class="text-link" data-project="milo">
+            Explore MILO ↗
+          </button>
+        </article>
+        <article id="cpp-evidence" class="skill-evidence" hidden>
+          <p class="eyebrow">C++ coursework</p>
+          <h3>Programming and problem-solving</h3>
+          <p>
+            Through school labs, I practice translating problems into C++
+            programs, working with data structures and object-oriented
+            programming, and testing and debugging my code.
+          </p>
+        </article>
+        <article id="python-evidence" class="skill-evidence" hidden>
+          <p class="eyebrow">Python foundations</p>
+          <h3>Building my programming skills</h3>
+          <p>
+            I have a foundational understanding of Python and am continuing to
+            strengthen my skills through coursework and practice. My focus is
+            writing clear code and developing my problem-solving ability.
+          </p>
+        </article>
+        <article id="r-evidence" class="skill-evidence" hidden>
+          <p class="eyebrow">R for data analytics</p>
+          <h3>Exploring and understanding data</h3>
+          <p>
+            In my data analytics coursework, I use R to work with data files and
+            apply statistical analysis to understand and interpret results.
+          </p>
+        </article>
+
+        <article id="sql-evidence" class="skill-evidence" hidden>
+          <p class="eyebrow">SQL coursework</p>
+          <h3>Working with relational databases</h3>
+          <p>
+            Through database labs, I practice retrieving, filtering, and
+            grouping data, writing subqueries, and inserting, updating, and
+            deleting records.
+          </p>
+        </article>
+
+        <article id="vscode-evidence" class="skill-evidence" hidden>
+          <p class="eyebrow">Development tools</p>
+          <h3>Working in Visual Studio Code</h3>
+          <p>
+            I use Visual Studio Code to write and organize code for coursework
+            and this portfolio, make changes across project files, and
+            investigate errors as I develop.
+          </p>
+        </article>
+      </section>
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="heading-row">
+          <div>
+            <p class="eyebrow">Ideas taking shape</p>
+            <h2 id="projects-title">Selected projects</h2>
+            <p>A glimpse into what I’m building and learning.</p>
+          </div>
+          <a class="text-link" href="projects.html">View all projects ↗</a>
+        </div>
+        <div
+          class="carousel"
+          id="project-carousel"
+          aria-label="Selected projects"
+          tabindex="0"
+        ></div>
+        <div class="carousel-controls">
+          <p>Scroll to explore <span aria-hidden="true">⟷</span></p>
+          <div>
+            <button
+              type="button"
+              class="circle-button"
+              data-scroll="-1"
+              aria-label="Previous projects"
+            >
+              ←
+            </button>
+            <button
+              type="button"
+              class="circle-button"
+              data-scroll="1"
+              aria-label="Next projects"
+            >
+              →
+            </button>
+          </div>
+        </div>
+      </section>
+      <section
+        class="section learning"
+        id="experience"
+        aria-labelledby="learning-title"
+      >
+        <div>
+          <p class="eyebrow">Growing with intention</p>
+          <h2 id="learning-title">Learning & Experience</h2>
+        </div>
+        <div class="experience-list">
+          <article>
+            <p class="badge">Certification in progress</p>
+            <h3>AWS Certified Developer – Associate</h3>
+            <p data-certification>In progress · Exam date not yet scheduled</p>
+            <p>
+              I’m preparing for the AWS Certified Developer – Associate
+              certification through the AWS Developer Learning Plan. My study
+              focus includes cloud application development, security, testing,
+              deployment, and troubleshooting.
+            </p>
+            <p>
+              I chose this certification to strengthen my software engineering
+              foundation and learn how to build and maintain applications on
+              AWS.
+            </p>
+          </article>
+          <article>
+            <p class="eyebrow">People, teamwork & responsibility</p>
+            <h3>Experience beyond the classroom</h3>
+            <p>
+              Warehouse operations at Amazon, elementary school tutoring with
+              Seattle Public Schools, and youth development with Boys & Girls
+              Club South Puget Sound.
+            </p>
+            <p>
+              These experiences have helped me practice communication,
+              adaptability, and care for the people I work with.
+            </p>
+          </article>
+        </div>
+      </section>
     </main>
     <footer class="site-footer">
-        <div>
-            <span class="footer-title">Let’s connect</span>
-            <p>Thoughtful conversations. New possibilities.</p>
-        </div>
-        <a class="text-link" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+      <div>
+        <span class="footer-title">Let’s connect</span>
+        <p>Thoughtful conversations. New possibilities.</p>
+      </div>
+      <a class="text-link" href="contact.html"
+        >Get in touch <span aria-hidden="true">↗</span></a
+      >
     </footer>
     <div class="verse-footer">
-        <p id="verse-text"> Commit to the LORD whatever you do, and He will establish your plans.</p>
-        <a
-          id="verse-reference"
-          href="https://www.biblegateway.com/passage/?search=Proverbs+16%3A3&version=NIV"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Proverbs 16:3 (NIV)
-        </a>
+      <p id="verse-text">
+        Commit to the LORD whatever you do, and He will establish your plans.
+      </p>
+      <a
+        id="verse-reference"
+        href="https://www.biblegateway.com/passage/?search=Proverbs+16%3A3&version=NIV"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Proverbs 16:3 (NIV)
+      </a>
     </div>
-    <dialog id="project-dialog" class="project-dialog" aria-labelledby="project-dialog-title">
-        <button class="dialog-close" type="button" data-close aria-label="Close project details">×</button>
-        <div id="project-dialog-content"></div>
+    <dialog
+      id="project-dialog"
+      class="project-dialog"
+      aria-labelledby="project-dialog-title"
+    >
+      <button
+        class="dialog-close"
+        type="button"
+        data-close
+        aria-label="Close project details"
+      >
+        ×
+      </button>
+      <div id="project-dialog-content"></div>
     </dialog>
-    <dialog id="resume-dialog" class="resume-dialog" aria-labelledby="resume-title">
-        <button class="dialog-close" type="button" data-close aria-label="Close résumé">×</button>
-        <p class="eyebrow">A closer look</p>
-        <h2 id="resume-title">Résumé</h2>
-        <div id="resume-content"></div>
+    <dialog
+      id="resume-dialog"
+      class="resume-dialog"
+      aria-labelledby="resume-title"
+    >
+      <button
+        class="dialog-close"
+        type="button"
+        data-close
+        aria-label="Close résumé"
+      >
+        ×
+      </button>
+      <p class="eyebrow">A closer look</p>
+      <h2 id="resume-title">Résumé</h2>
+      <div id="resume-content"></div>
     </dialog>
-</body>
+  </body>
 </html>
